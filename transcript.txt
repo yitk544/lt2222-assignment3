@@ -1,0 +1,242 @@
+Script started on 2026-04-10 15:21:04+02:00 [TERM="xterm-256color" TTY="/dev/pts/7" COLUMNS="80" LINES="22"]
+]0;guslouyi@GU.GU.SE@mltgpu-2:~/lt2222-assignment3[?2004h[guslouyi@GU.GU.SE@mltgpu-2 lt2222-assignment3]$ python train_fasttext.py ra[K[Ktrain. tsv dev.tsv test.tsv --output_model fasttext.model
+[?2004lnumber of sentences: 1004
+saved model to fasttext.model
+]0;guslouyi@GU.GU.SE@mltgpu-2:~/lt2222-assignment3[?2004h[guslouyi@GU.GU.SE@mltgpu-2 lt2222-assignment3]$ python sentence_emd[Kbeddings.py t rain.tsv --model fasttext.model --output train_emb.npy
+[?2004lsaved 701 embeddings to train_emb.npy
+]0;guslouyi@GU.GU.SE@mltgpu-2:~/lt2222-assignment3[?2004h[guslouyi@GU.GU.SE@mltgpu-2 lt2222-assignment3]$ python sentence_embeddings.py train.tsv --model fasttext.model --output train_emb.npy[1Pn_emb.npy[1Pn_emb.npy[C[1P_emb.npy[1P_emb.npy[1P_emb.npyd_emb.npye_emb.npyv_emb.npy[1P[1P[1P[1P[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C.t[1P[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cd.[1@t[1@e[1@v[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C
+[C[C[C[C[C[C[C[C
+[?2004lsaved 99 embeddings to dev_emb.npy
+]0;guslouyi@GU.GU.SE@mltgpu-2:~/lt2222-assignment3[?2004h[guslouyi@GU.GU.SE@mltgpu-2 lt2222-assignment3]$ python sentence_embeddings.py dev.tsv --model fasttext.model --output dev_emb.npy[1P_emb.npy[1P_emb.npy[1P_emb.npyt_emb.npye_emb.npys_emb.npyt_emb.npy[1P[1P[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C.t[1P[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Ct.[1@t[1@e[1@s[1@t
+[?2004lsaved 204 embeddings to test_emb.npy
+]0;guslouyi@GU.GU.SE@mltgpu-2:~/lt2222-assignment3[?2004h[guslouyi@GU.GU.SE@mltgpu-2 lt2222-assignment3]$ python train_classifier.py\
+[?2004l[?2004h> --emd[Kbeddings train_emb.npu[Ky\
+[?2004l[?2004h> l[K--labels train_emb_labels.npy\
+[?2004l[?2004h> --dev_embeddings dev_emb.npy\
+[?2004l[?2004h> --dev_labels dev_emb_labels.npy\
+[?2004l[?2004h> --epochs 100 --batch_Size[K[K[K[Ksix[Kze_[K 32\
+[?2004l[?2004h> --output model.pt
+[?2004lpython3.12: can't open file '/home/guslouyi@GU.GU.SE/lt2222-assignment3/train_classifier.py--embeddings': [Errno 2] No such file or directory
+]0;guslouyi@GU.GU.SE@mltgpu-2:~/lt2222-assignment3[?2004h[guslouyi@GU.GU.SE@mltgpu-2 lt2222-assignment3]$ [7mpython train_classifier.py --em[27m[7mb[27m[7meddings train_emb.npy --labels train_emb_labels.npy --dev_embeddings dev_emb.np[27m[7my[27m[7m --dev_labels dev_emb_labels.npy --epochs 100 --batch_size 32 --output model.pt[27m [A[A[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cpython train_classifier.py --embeddings train_emb.npy --labels train_emb_labels.npy --dev_embeddings dev_emb.npy --dev_labels dev_emb_labels.npy --epochs 100 --batch_size 32 --output model.pt [A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Kt
+[?2004l
+epoch 1 loss: 1.8445874127474697
+dev accuracy: 0.32323232323232326
+epoch 2 loss: 1.6565785678950222
+dev accuracy: 0.5151515151515151
+epoch 3 loss: 1.4954921223900535
+dev accuracy: 0.5454545454545454
+epoch 4 loss: 1.3480138291012158
+dev accuracy: 0.5858585858585859
+epoch 5 loss: 1.217506159435619
+dev accuracy: 0.6161616161616161
+epoch 6 loss: 1.1069928407669067
+dev accuracy: 0.6262626262626263
+epoch 7 loss: 1.0134996229952031
+dev accuracy: 0.6262626262626263
+epoch 8 loss: 0.9391761909831654
+dev accuracy: 0.6464646464646465
+epoch 9 loss: 0.8798369575630535
+dev accuracy: 0.6565656565656566
+epoch 10 loss: 0.8260449740019712
+dev accuracy: 0.6666666666666666
+epoch 11 loss: 0.7829752943732522
+dev accuracy: 0.6868686868686869
+epoch 12 loss: 0.7450876317240975
+dev accuracy: 0.696969696969697
+epoch 13 loss: 0.7167668532241475
+dev accuracy: 0.6868686868686869
+epoch 14 loss: 0.6867911842736331
+dev accuracy: 0.6868686868686869
+epoch 15 loss: 0.6625803099437193
+dev accuracy: 0.6767676767676768
+epoch 16 loss: 0.6401513083414598
+dev accuracy: 0.7070707070707071
+epoch 17 loss: 0.6168814965269782
+dev accuracy: 0.7171717171717171
+epoch 18 loss: 0.5957200960679487
+dev accuracy: 0.7171717171717171
+epoch 19 loss: 0.5845289352265272
+dev accuracy: 0.696969696969697
+epoch 20 loss: 0.5615578578277067
+dev accuracy: 0.696969696969697
+epoch 21 loss: 0.5514002428813414
+dev accuracy: 0.7171717171717171
+epoch 22 loss: 0.5349644354798577
+dev accuracy: 0.696969696969697
+epoch 23 loss: 0.527640853415836
+dev accuracy: 0.7272727272727273
+epoch 24 loss: 0.5131487561897798
+dev accuracy: 0.7171717171717171
+epoch 25 loss: 0.5028593865307894
+dev accuracy: 0.7171717171717171
+epoch 26 loss: 0.48838588324460114
+dev accuracy: 0.7171717171717171
+epoch 27 loss: 0.4788354310122403
+dev accuracy: 0.7171717171717171
+epoch 28 loss: 0.4683763235807419
+dev accuracy: 0.7171717171717171
+epoch 29 loss: 0.46137314357540826
+dev accuracy: 0.7171717171717171
+epoch 30 loss: 0.44765216924927453
+dev accuracy: 0.6868686868686869
+epoch 31 loss: 0.4380157075145028
+dev accuracy: 0.6767676767676768
+epoch 32 loss: 0.42953241819685156
+dev accuracy: 0.6868686868686869
+epoch 33 loss: 0.4187566021626646
+dev accuracy: 0.696969696969697
+epoch 34 loss: 0.4127677861939777
+dev accuracy: 0.7070707070707071
+epoch 35 loss: 0.40056394988840277
+dev accuracy: 0.7070707070707071
+epoch 36 loss: 0.3922449905763973
+dev accuracy: 0.696969696969697
+epoch 37 loss: 0.3861091434955597
+dev accuracy: 0.7070707070707071
+epoch 38 loss: 0.37601059539751575
+dev accuracy: 0.696969696969697
+epoch 39 loss: 0.3661175600507043
+dev accuracy: 0.6767676767676768
+epoch 40 loss: 0.3606883639639074
+dev accuracy: 0.6868686868686869
+epoch 41 loss: 0.3518279255791144
+dev accuracy: 0.7171717171717171
+epoch 42 loss: 0.3449923985383727
+dev accuracy: 0.696969696969697
+epoch 43 loss: 0.33547908067703247
+dev accuracy: 0.6868686868686869
+epoch 44 loss: 0.3341583088040352
+dev accuracy: 0.6666666666666666
+epoch 45 loss: 0.31985312497073953
+dev accuracy: 0.6868686868686869
+epoch 46 loss: 0.31577550213445316
+dev accuracy: 0.6767676767676768
+epoch 47 loss: 0.30528750541535293
+dev accuracy: 0.696969696969697
+epoch 48 loss: 0.30506655370647257
+dev accuracy: 0.6767676767676768
+epoch 49 loss: 0.2938818166201765
+dev accuracy: 0.6868686868686869
+epoch 50 loss: 0.28712951662865555
+dev accuracy: 0.7070707070707071
+epoch 51 loss: 0.2789784148335457
+dev accuracy: 0.6868686868686869
+epoch 52 loss: 0.2748811339790171
+dev accuracy: 0.6767676767676768
+epoch 53 loss: 0.2640023461797021
+dev accuracy: 0.6767676767676768
+epoch 54 loss: 0.2613638554784385
+dev accuracy: 0.6767676767676768
+epoch 55 loss: 0.2573374719782309
+dev accuracy: 0.6868686868686869
+epoch 56 loss: 0.2495133521204645
+dev accuracy: 0.6767676767676768
+epoch 57 loss: 0.24390768801624124
+dev accuracy: 0.6767676767676768
+epoch 58 loss: 0.2398310202089223
+dev accuracy: 0.6767676767676768
+epoch 59 loss: 0.2312097576531497
+dev accuracy: 0.6868686868686869
+epoch 60 loss: 0.22906581989743494
+dev accuracy: 0.6767676767676768
+epoch 61 loss: 0.22388976947827774
+dev accuracy: 0.6868686868686869
+epoch 62 loss: 0.2175860567526384
+dev accuracy: 0.6868686868686869
+epoch 63 loss: 0.21203884516250004
+dev accuracy: 0.696969696969697
+epoch 64 loss: 0.2066093229434707
+dev accuracy: 0.6767676767676768
+epoch 65 loss: 0.19932159747589717
+dev accuracy: 0.6868686868686869
+epoch 66 loss: 0.19614914533766833
+dev accuracy: 0.6767676767676768
+epoch 67 loss: 0.1892259879545732
+dev accuracy: 0.6767676767676768
+epoch 68 loss: 0.1842902536419305
+dev accuracy: 0.6767676767676768
+epoch 69 loss: 0.18178445066918025
+dev accuracy: 0.6767676767676768
+epoch 70 loss: 0.17711366713047028
+dev accuracy: 0.6868686868686869
+epoch 71 loss: 0.17264695262367075
+dev accuracy: 0.6767676767676768
+epoch 72 loss: 0.16783018308607014
+dev accuracy: 0.6666666666666666
+epoch 73 loss: 0.16380801661448044
+dev accuracy: 0.6767676767676768
+epoch 74 loss: 0.15849364244125105
+dev accuracy: 0.6767676767676768
+epoch 75 loss: 0.1552047228271311
+dev accuracy: 0.6767676767676768
+epoch 76 loss: 0.14992952651598238
+dev accuracy: 0.6767676767676768
+epoch 77 loss: 0.14671025797724724
+dev accuracy: 0.6767676767676768
+epoch 78 loss: 0.14155474271286617
+dev accuracy: 0.6767676767676768
+epoch 79 loss: 0.13778897374868393
+dev accuracy: 0.6868686868686869
+epoch 80 loss: 0.13681669905781746
+dev accuracy: 0.6868686868686869
+epoch 81 loss: 0.13405332748185506
+dev accuracy: 0.696969696969697
+epoch 82 loss: 0.12746588039127263
+dev accuracy: 0.6868686868686869
+epoch 83 loss: 0.12575209699571133
+dev accuracy: 0.6767676767676768
+epoch 84 loss: 0.12274583903225986
+dev accuracy: 0.6868686868686869
+epoch 85 loss: 0.1192048391835256
+dev accuracy: 0.6868686868686869
+epoch 86 loss: 0.11696731773289767
+dev accuracy: 0.6868686868686869
+epoch 87 loss: 0.11359183862805367
+dev accuracy: 0.6767676767676768
+epoch 88 loss: 0.11168425699526613
+dev accuracy: 0.6868686868686869
+epoch 89 loss: 0.10775979777628725
+dev accuracy: 0.6767676767676768
+epoch 90 loss: 0.10589703951369632
+dev accuracy: 0.6767676767676768
+epoch 91 loss: 0.10273404995148833
+dev accuracy: 0.6868686868686869
+epoch 92 loss: 0.10033599456602876
+dev accuracy: 0.6767676767676768
+epoch 93 loss: 0.09820058941841125
+dev accuracy: 0.6767676767676768
+epoch 94 loss: 0.09446483359418133
+dev accuracy: 0.6767676767676768
+epoch 95 loss: 0.09246571209620345
+dev accuracy: 0.6868686868686869
+epoch 96 loss: 0.09004158120263707
+dev accuracy: 0.6868686868686869
+epoch 97 loss: 0.08772602524947036
+dev accuracy: 0.6767676767676768
+epoch 98 loss: 0.08674219995737076
+dev accuracy: 0.696969696969697
+epoch 99 loss: 0.083339172500101
+dev accuracy: 0.6868686868686869
+epoch 100 loss: 0.08279806494035503
+dev accuracy: 0.6767676767676768
+saved model to model.pt
+saved plot to training_plot.png
+]0;guslouyi@GU.GU.SE@mltgpu-2:~/lt2222-assignment3[?2004h[guslouyi@GU.GU.SE@mltgpu-2 lt2222-assignment3]$ 
+[?2004l]0;guslouyi@GU.GU.SE@mltgpu-2:~/lt2222-assignment3[?2004h[guslouyi@GU.GU.SE@mltgpu-2 lt2222-assignment3]$ [7mpython evaluate.py --model mode[27m[7ml[27m[7m.pt --embeddings test_emb.npy --labels test_emb_labels.npy [27m
+[A[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cpython evaluate.py --model model.pt --embeddings test_emb.npy --labels test_emb_labels.npy
+[A
+[?2004laccuracy: 0.6617647058823529
+chance level: 0.14285714285714285
+classes: ['entertainment', 'geography', 'health', 'politics', 'science/technology', 'sports', 'travel']
+confusion matrix:
+[[ 8  0  0  0  5  0  6]
+ [ 2 11  0  0  3  0  1]
+ [ 1  0 14  2  3  0  2]
+ [ 0  0  6 21  0  0  3]
+ [ 2  4  3  3 33  3  3]
+ [ 0  1  2  2  3 16  1]
+ [ 2  0  1  0  3  2 32]]
+]0;guslouyi@GU.GU.SE@mltgpu-2:~/lt2222-assignment3[?2004h[guslouyi@GU.GU.SE@mltgpu-2 lt2222-assignment3]$ exit
+[?2004lexit
+
+Script done on 2026-04-10 15:27:31+02:00 [COMMAND_EXIT_CODE="0"]
